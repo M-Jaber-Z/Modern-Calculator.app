@@ -1,1 +1,52 @@
 @import "tailwindcss";
+
+button {
+    border: 1px solid black;
+    background-color: hsl(0, 0%, 90%);
+    font-size: xx-large;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.5s;
+    border: none;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: hsl(225, 21%, 49%);
+    color: white;
+
+}
+
+#equalBtn {
+    background-color: hsl(6, 76%, 60%);
+    color: white;
+    height: 100%;
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#resetBtn {
+    height: 100%;
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ThBtn {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    font-size: medium;
+    border: none;
+    margin: 5px;
+}
+
+#ThBtn:hover {
+    background-color: blue;
+    color: white;
+}

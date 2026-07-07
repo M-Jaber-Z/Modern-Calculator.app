@@ -1,11 +1,13 @@
-import Contain from "./Container"
+import React from 'react'
+import Container from './Container'
+import { useState } from 'react'
 
-const App = () => {
+function App() {
 
   return (
-    <main className="h-dvh bg-gray-300 flex justify-center items-center">
-      <Contain/>
-    </main>
+    <div className=' w-screen h-screen flex justify-center items-center bg-[hsl(225,21%,49%)]'>
+      <Container/>
+    </div>
   )
 }
 

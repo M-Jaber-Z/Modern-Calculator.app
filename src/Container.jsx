@@ -1,13 +1,32 @@
-import Left from "./Left"
-import Right from "./Right"
+import React from 'react'
+import DataContainer from './DataContainer'
+import BtnContainer from './BtnContainer'
+import { useState } from 'react'
+function Container() {
 
-const Contain = () =>{
-    return(
-        <section className="w-7xl bg-white h-8/10 flex justify-center items-center rounded-2xl">
-            <Left/>
-            <Right/>
-        </section>
-    )
+  const [value, setValue] = useState('')
+
+  function addNumber(num) {
+    setValue(value + num)
+  }
+
+  const equal = () => {
+    setValue(eval(value).toString())
+  }
+
+  const reset = () => {
+    setValue(" ")
+  }
+  function del() {
+    setValue((prev) => prev.slice(0, -1))
+  }
+
+  return (
+    <div className=' w-130 h-150'>
+      <DataContainer value={value} />
+      <BtnContainer addNumber={addNumber} equal={equal} reset={reset} del={del} />
+    </div>
+  )
 }
 
-export default Contain
+export default Container
