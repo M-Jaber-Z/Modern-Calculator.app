@@ -1,11 +1,13 @@
 import React from 'react'
 // import DataContainer from './DataContainer'
 
-function BtnContainer({ addNumber, equal, reset, del }) {
+function BtnContainer({ addNumber, equal, reset, del, BtnBgColor }) {
 
 
   return (
-    <div className='w-full h-7/10 grid grid-cols-4 grid-rows-4 gap-3 p-2 bg-[hsl(221,38%,21%)] rounded-sm'>
+    <div className='w-full h-7/10 grid grid-cols-4 grid-rows-4 gap-3 p-2 rounded-sm' style={{
+      backgroundColor: BtnBgColor.btnbgcolor
+    }}>
       <button onClick={() => addNumber('7')}>7</button>
       <button onClick={() => addNumber('8')}>8</button>
       <button onClick={() => addNumber('9')}>9</button>
@@ -31,3 +33,5 @@ function BtnContainer({ addNumber, equal, reset, del }) {
 }
 
 export default BtnContainer
+
+// bg-[hsl(221,38%,21%)]
